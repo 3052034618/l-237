@@ -1,0 +1,352 @@
+[
+  {
+    "id": "TX001",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "cashierId": "E001",
+    "cashierName": "张小红",
+    "items": [
+      { "productId": "P001", "productName": "有机西红柿", "quantity": 2, "unitPrice": 8.9, "discount": 2.67, "subtotal": 15.13 },
+      { "productId": "P005", "productName": "土鸡蛋", "quantity": 10, "unitPrice": 1.8, "discount": 0, "subtotal": 18 }
+    ],
+    "totalAmount": 35.8,
+    "discountAmount": 2.67,
+    "payAmount": 33.13,
+    "payMethod": "wechat",
+    "memberId": "M001",
+    "memberName": "王先生",
+    "pointsEarned": 3,
+    "createTime": "2026-06-15T09:15:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "TX002",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "cashierId": "E002",
+    "cashierName": "李美丽",
+    "items": [
+      { "productId": "P019", "productName": "可口可乐 330ml*24罐", "quantity": 1, "unitPrice": 59.9, "discount": 11.98, "subtotal": 47.92 },
+      { "productId": "P021", "productName": "农夫山泉 550ml*24瓶", "quantity": 2, "unitPrice": 29.9, "discount": 11.96, "subtotal": 47.84 }
+    ],
+    "totalAmount": 119.7,
+    "discountAmount": 23.94,
+    "payAmount": 95.76,
+    "payMethod": "alipay",
+    "pointsEarned": 9,
+    "createTime": "2026-06-15T09:45:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "TX003",
+    "storeId": "S002",
+    "storeName": "智慧生活超市(海淀店)",
+    "cashierId": "E008",
+    "cashierName": "周雪",
+    "items": [
+      { "productId": "P008", "productName": "康师傅红烧牛肉面", "quantity": 3, "unitPrice": 4.5, "discount": 0, "subtotal": 13.5 },
+      { "productId": "P009", "productName": "乐事薯片原味70g", "quantity": 2, "unitPrice": 6.9, "discount": 0, "subtotal": 13.8 },
+      { "productId": "P010", "productName": "奥利奥饼干原味", "quantity": 1, "unitPrice": 12.8, "discount": 0, "subtotal": 12.8 }
+    ],
+    "totalAmount": 40.1,
+    "discountAmount": 0,
+    "payAmount": 40.1,
+    "payMethod": "cash",
+    "pointsEarned": 4,
+    "createTime": "2026-06-15T10:02:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "TX004",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "cashierId": "E001",
+    "cashierName": "张小红",
+    "items": [
+      { "productId": "P030", "productName": "维达抽纸 3层100抽*8包", "quantity": 2, "unitPrice": 39.9, "discount": 0, "subtotal": 79.8 },
+      { "productId": "P032", "productName": "蓝月亮洗衣液 3kg", "quantity": 1, "unitPrice": 49.9, "discount": 0, "subtotal": 49.9 }
+    ],
+    "totalAmount": 129.7,
+    "discountAmount": 0,
+    "payAmount": 129.7,
+    "payMethod": "card",
+    "memberId": "M003",
+    "memberName": "赵女士",
+    "pointsEarned": 13,
+    "createTime": "2026-06-15T10:28:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "TX005",
+    "storeId": "S004",
+    "storeName": "智慧生活超市(西城店)",
+    "cashierId": "E013",
+    "cashierName": "吴杰",
+    "items": [
+      { "productId": "P003", "productName": "红富士苹果", "quantity": 3, "unitPrice": 9.8, "discount": 4.41, "subtotal": 24.99 },
+      { "productId": "P004", "productName": "海南香蕉", "quantity": 2, "unitPrice": 6.5, "discount": 1.95, "subtotal": 11.05 },
+      { "productId": "P006", "productName": "新鲜牛奶 1L", "quantity": 2, "unitPrice": 15.9, "discount": 4.77, "subtotal": 27.03 }
+    ],
+    "totalAmount": 84.2,
+    "discountAmount": 11.13,
+    "payAmount": 73.07,
+    "payMethod": "wechat",
+    "memberId": "M005",
+    "memberName": "孙先生",
+    "pointsEarned": 7,
+    "createTime": "2026-06-15T10:50:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "TX006",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "cashierId": "E002",
+    "cashierName": "李美丽",
+    "items": [
+      { "productId": "P034", "productName": "高露洁牙膏 140g", "quantity": 1, "unitPrice": 12.9, "discount": 0, "subtotal": 12.9 },
+      { "productId": "P035", "productName": "海飞丝洗发水 400ml", "quantity": 1, "unitPrice": 45.9, "discount": 0, "subtotal": 45.9 },
+      { "productId": "P033", "productName": "舒肤佳香皂 115g*3块", "quantity": 1, "unitPrice": 17.9, "discount": 0, "subtotal": 17.9 }
+    ],
+    "totalAmount": 76.7,
+    "discountAmount": 26.8,
+    "payAmount": 49.9,
+    "payMethod": "alipay",
+    "memberId": "M002",
+    "memberName": "李女士",
+    "pointsEarned": 5,
+    "createTime": "2026-06-15T11:15:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "TX007",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "cashierId": "E001",
+    "cashierName": "张小红",
+    "items": [
+      { "productId": "P014", "productName": "金龙鱼花生油 5L", "quantity": 1, "unitPrice": 109.9, "discount": 0, "subtotal": 109.9 },
+      { "productId": "P015", "productName": "海天酱油 500ml", "quantity": 2, "unitPrice": 9.9, "discount": 0, "subtotal": 19.8 }
+    ],
+    "totalAmount": 129.7,
+    "discountAmount": 0,
+    "payAmount": 129.7,
+    "payMethod": "cash",
+    "pointsEarned": 13,
+    "createTime": "2026-06-15T11:40:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "TX008",
+    "storeId": "S002",
+    "storeName": "智慧生活超市(海淀店)",
+    "cashierId": "E008",
+    "cashierName": "周雪",
+    "items": [
+      { "productId": "P026", "productName": "三全速冻水饺", "quantity": 3, "unitPrice": 25.8, "discount": 0, "subtotal": 77.4 },
+      { "productId": "P029", "productName": "安井鱼丸 500g", "quantity": 2, "unitPrice": 22.8, "discount": 0, "subtotal": 45.6 }
+    ],
+    "totalAmount": 123,
+    "discountAmount": 30,
+    "payAmount": 93,
+    "payMethod": "wechat",
+    "memberId": "M004",
+    "memberName": "周先生",
+    "pointsEarned": 9,
+    "createTime": "2026-06-15T12:05:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "TX009",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "cashierId": "E003",
+    "cashierName": "王芳",
+    "items": [
+      { "productId": "P020", "productName": "百事可乐 500ml", "quantity": 3, "unitPrice": 3.5, "discount": 2.1, "subtotal": 8.4 },
+      { "productId": "P024", "productName": "康师傅冰红茶 500ml", "quantity": 5, "unitPrice": 3, "discount": 3, "subtotal": 12 }
+    ],
+    "totalAmount": 25.5,
+    "discountAmount": 5.1,
+    "payAmount": 20.4,
+    "payMethod": "alipay",
+    "pointsEarned": 2,
+    "createTime": "2026-06-15T13:20:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "TX010",
+    "storeId": "S004",
+    "storeName": "智慧生活超市(西城店)",
+    "cashierId": "E014",
+    "cashierName": "郑琳",
+    "items": [
+      { "productId": "P007", "productName": "猪肉(前腿)", "quantity": 1.5, "unitPrice": 32.8, "discount": 7.38, "subtotal": 41.82 },
+      { "productId": "P041", "productName": "胡萝卜", "quantity": 1, "unitPrice": 3.8, "discount": 0.57, "subtotal": 3.23 }
+    ],
+    "totalAmount": 53,
+    "discountAmount": 7.95,
+    "payAmount": 45.05,
+    "payMethod": "wechat",
+    "memberId": "M007",
+    "memberName": "郑女士",
+    "pointsEarned": 4,
+    "createTime": "2026-06-15T14:00:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "TX011",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "cashierId": "E002",
+    "cashierName": "李美丽",
+    "items": [
+      { "productId": "P012", "productName": "三只松鼠每日坚果", "quantity": 1, "unitPrice": 89.9, "discount": 0, "subtotal": 89.9 },
+      { "productId": "P011", "productName": "德芙巧克力丝滑牛奶", "quantity": 2, "unitPrice": 19.9, "discount": 0, "subtotal": 39.8 }
+    ],
+    "totalAmount": 129.7,
+    "discountAmount": 20,
+    "payAmount": 109.7,
+    "payMethod": "card",
+    "memberId": "M008",
+    "memberName": "钱先生",
+    "pointsEarned": 11,
+    "createTime": "2026-06-15T14:45:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "TX012",
+    "storeId": "S002",
+    "storeName": "智慧生活超市(海淀店)",
+    "cashierId": "E009",
+    "cashierName": "马超",
+    "items": [
+      { "productId": "P023", "productName": "红牛功能饮料 250ml", "quantity": 4, "unitPrice": 6, "discount": 4.8, "subtotal": 19.2 },
+      { "productId": "P045", "productName": "雀巢咖啡速溶 100条", "quantity": 1, "unitPrice": 89.9, "discount": 17.98, "subtotal": 71.92 }
+    ],
+    "totalAmount": 113.9,
+    "discountAmount": 22.78,
+    "payAmount": 91.12,
+    "payMethod": "alipay",
+    "memberId": "M001",
+    "memberName": "王先生",
+    "pointsEarned": 9,
+    "createTime": "2026-06-15T15:10:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "TX013",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "cashierId": "E003",
+    "cashierName": "王芳",
+    "items": [
+      { "productId": "P040", "productName": "西瓜(麒麟瓜)", "quantity": 8.5, "unitPrice": 3.98, "discount": 5.07, "subtotal": 28.76 }
+    ],
+    "totalAmount": 33.83,
+    "discountAmount": 5.07,
+    "payAmount": 28.76,
+    "payMethod": "wechat",
+    "pointsEarned": 3,
+    "createTime": "2026-06-15T15:40:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "TX014",
+    "storeId": "S004",
+    "storeName": "智慧生活超市(西城店)",
+    "cashierId": "E013",
+    "cashierName": "吴杰",
+    "items": [
+      { "productId": "P038", "productName": "蒙牛纯牛奶 250ml*16盒", "quantity": 2, "unitPrice": 49.9, "discount": 19.96, "subtotal": 79.84 },
+      { "productId": "P025", "productName": "蒙牛酸奶 100g*8杯", "quantity": 3, "unitPrice": 29.9, "discount": 0, "subtotal": 89.7 }
+    ],
+    "totalAmount": 199.5,
+    "discountAmount": 49.96,
+    "payAmount": 149.54,
+    "payMethod": "cash",
+    "memberId": "M006",
+    "memberName": "冯女士",
+    "pointsEarned": 15,
+    "createTime": "2026-06-15T16:15:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "TX015",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "cashierId": "E001",
+    "cashierName": "张小红",
+    "items": [
+      { "productId": "P036", "productName": "双汇火腿肠 30g*10支", "quantity": 2, "unitPrice": 15.9, "discount": 0, "subtotal": 31.8 },
+      { "productId": "P037", "productName": "白象方便面 5连包", "quantity": 3, "unitPrice": 12.5, "discount": 0, "subtotal": 37.5 }
+    ],
+    "totalAmount": 69.3,
+    "discountAmount": 0,
+    "payAmount": 69.3,
+    "payMethod": "alipay",
+    "pointsEarned": 7,
+    "createTime": "2026-06-15T16:50:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "TX016",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "cashierId": "E002",
+    "cashierName": "李美丽",
+    "items": [
+      { "productId": "P009", "productName": "乐事薯片原味70g", "quantity": 1, "unitPrice": 6.9, "discount": 0, "subtotal": 6.9 },
+      { "productId": "P010", "productName": "奥利奥饼干原味", "quantity": 1, "unitPrice": 12.8, "discount": 0, "subtotal": 12.8 },
+      { "productId": "P011", "productName": "德芙巧克力丝滑牛奶", "quantity": 1, "unitPrice": 19.9, "discount": 0, "subtotal": 19.9 },
+      { "productId": "P013", "productName": "旺旺雪饼", "quantity": 1, "unitPrice": 8.8, "discount": 0, "subtotal": 8.8 }
+    ],
+    "totalAmount": 48.4,
+    "discountAmount": 8.5,
+    "payAmount": 39.9,
+    "payMethod": "wechat",
+    "memberId": "M002",
+    "memberName": "李女士",
+    "pointsEarned": 4,
+    "createTime": "2026-06-15T17:20:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "TX017",
+    "storeId": "S002",
+    "storeName": "智慧生活超市(海淀店)",
+    "cashierId": "E008",
+    "cashierName": "周雪",
+    "items": [
+      { "productId": "P042", "productName": "橙子(赣南脐橙)", "quantity": 5, "unitPrice": 7.98, "discount": 5.99, "subtotal": 33.91 },
+      { "productId": "P018", "productName": "食用盐 400g", "quantity": 3, "unitPrice": 2.5, "discount": 0, "subtotal": 7.5 }
+    ],
+    "totalAmount": 47.4,
+    "discountAmount": 5.99,
+    "payAmount": 41.41,
+    "payMethod": "cash",
+    "pointsEarned": 4,
+    "createTime": "2026-06-15T17:55:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "TX018",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "cashierId": "E003",
+    "cashierName": "王芳",
+    "items": [
+      { "productId": "P044", "productName": "超能洗洁精 1.5kg", "quantity": 2, "unitPrice": 22.9, "discount": 0, "subtotal": 45.8 },
+      { "productId": "P031", "productName": "心相印卷纸 10卷", "quantity": 1, "unitPrice": 35.9, "discount": 0, "subtotal": 35.9 }
+    ],
+    "totalAmount": 81.7,
+    "discountAmount": 0,
+    "payAmount": 81.7,
+    "payMethod": "alipay",
+    "memberId": "M010",
+    "memberName": "韩先生",
+    "pointsEarned": 8,
+    "createTime": "2026-06-15T18:30:00Z",
+    "status": "completed"
+  }
+]

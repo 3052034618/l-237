@@ -1,0 +1,222 @@
+[
+  {
+    "id": "RP001",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "supplierId": "SU001",
+    "supplierName": "北京绿源农业",
+    "items": [
+      {
+        "productId": "P001",
+        "productName": "有机西红柿",
+        "currentStock": 85,
+        "safetyStock": 30,
+        "requestQuantity": 100,
+        "unitPrice": 4.5,
+        "subtotal": 450
+      },
+      {
+        "productId": "P002",
+        "productName": "新鲜黄瓜",
+        "currentStock": 120,
+        "safetyStock": 40,
+        "requestQuantity": 150,
+        "unitPrice": 2.8,
+        "subtotal": 420
+      },
+      {
+        "productId": "P041",
+        "productName": "胡萝卜",
+        "currentStock": 15,
+        "safetyStock": 40,
+        "requestQuantity": 120,
+        "unitPrice": 1.5,
+        "subtotal": 180
+      }
+    ],
+    "totalAmount": 1050,
+    "status": "approved",
+    "createTime": "2026-06-13T09:30:00Z",
+    "expectDeliveryTime": "2026-06-15T08:00:00Z",
+    "operator": "王采购",
+    "remark": "周末蔬菜需求量大，请优先配送"
+  },
+  {
+    "id": "RP002",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "supplierId": "SU002",
+    "supplierName": "贵阳南明老干妈",
+    "items": [
+      {
+        "productId": "P016",
+        "productName": "老干妈辣椒酱",
+        "currentStock": 8,
+        "safetyStock": 25,
+        "requestQuantity": 80,
+        "unitPrice": 6.5,
+        "subtotal": 520
+      }
+    ],
+    "totalAmount": 520,
+    "status": "pending",
+    "createTime": "2026-06-14T14:20:00Z",
+    "expectDeliveryTime": "2026-06-17T10:00:00Z",
+    "operator": "王采购"
+  },
+  {
+    "id": "RP003",
+    "storeId": "S002",
+    "storeName": "智慧生活超市(海淀店)",
+    "supplierId": "SU003",
+    "supplierName": "思念食品",
+    "items": [
+      {
+        "productId": "P027",
+        "productName": "思念汤圆 400g",
+        "currentStock": 5,
+        "safetyStock": 20,
+        "requestQuantity": 60,
+        "unitPrice": 10.5,
+        "subtotal": 630
+      },
+      {
+        "productId": "P026",
+        "productName": "三全速冻水饺",
+        "currentStock": 65,
+        "safetyStock": 25,
+        "requestQuantity": 50,
+        "unitPrice": 14.5,
+        "subtotal": 725
+      }
+    ],
+    "totalAmount": 1355,
+    "status": "confirmed",
+    "createTime": "2026-06-12T11:00:00Z",
+    "expectDeliveryTime": "2026-06-16T09:00:00Z",
+    "operator": "李采购",
+    "remark": "请放在冷冻库区"
+  },
+  {
+    "id": "RP004",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "supplierId": "SU004",
+    "supplierName": "可口可乐公司",
+    "items": [
+      {
+        "productId": "P019",
+        "productName": "可口可乐 330ml*24罐",
+        "currentStock": 68,
+        "safetyStock": 25,
+        "requestQuantity": 100,
+        "unitPrice": 38,
+        "subtotal": 3800
+      }
+    ],
+    "totalAmount": 3800,
+    "status": "shipped",
+    "createTime": "2026-06-11T16:45:00Z",
+    "expectDeliveryTime": "2026-06-15T14:00:00Z",
+    "operator": "王采购"
+  },
+  {
+    "id": "RP005",
+    "storeId": "S004",
+    "storeName": "智慧生活超市(西城店)",
+    "supplierId": "SU005",
+    "supplierName": "维达纸业",
+    "items": [
+      {
+        "productId": "P030",
+        "productName": "维达抽纸 3层100抽*8包",
+        "currentStock": 85,
+        "safetyStock": 30,
+        "requestQuantity": 80,
+        "unitPrice": 24,
+        "subtotal": 1920
+      },
+      {
+        "productId": "P031",
+        "productName": "心相印卷纸 10卷",
+        "currentStock": 60,
+        "safetyStock": 25,
+        "requestQuantity": 60,
+        "unitPrice": 21,
+        "subtotal": 1260
+      }
+    ],
+    "totalAmount": 3180,
+    "status": "received",
+    "createTime": "2026-06-10T10:15:00Z",
+    "expectDeliveryTime": "2026-06-13T11:00:00Z",
+    "actualDeliveryTime": "2026-06-13T10:30:00Z",
+    "operator": "赵采购"
+  },
+  {
+    "id": "RP006",
+    "storeId": "S002",
+    "storeName": "智慧生活超市(海淀店)",
+    "supplierId": "SU006",
+    "supplierName": "伊利集团",
+    "items": [
+      {
+        "productId": "P006",
+        "productName": "新鲜牛奶 1L",
+        "currentStock": 45,
+        "safetyStock": 20,
+        "requestQuantity": 80,
+        "unitPrice": 9.5,
+        "subtotal": 760
+      },
+      {
+        "productId": "P039",
+        "productName": "伊利优酸乳 250ml*24盒",
+        "currentStock": 55,
+        "safetyStock": 20,
+        "requestQuantity": 40,
+        "unitPrice": 34,
+        "subtotal": 1360
+      }
+    ],
+    "totalAmount": 2120,
+    "status": "pending",
+    "createTime": "2026-06-14T15:30:00Z",
+    "expectDeliveryTime": "2026-06-16T08:00:00Z",
+    "operator": "李采购",
+    "remark": "牛奶需冷链配送"
+  },
+  {
+    "id": "RP007",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "supplierId": "SU007",
+    "supplierName": "康师傅控股",
+    "items": [
+      {
+        "productId": "P008",
+        "productName": "康师傅红烧牛肉面",
+        "currentStock": 320,
+        "safetyStock": 80,
+        "requestQuantity": 200,
+        "unitPrice": 2.3,
+        "subtotal": 460
+      },
+      {
+        "productId": "P024",
+        "productName": "康师傅冰红茶 500ml",
+        "currentStock": 250,
+        "safetyStock": 80,
+        "requestQuantity": 300,
+        "unitPrice": 1.5,
+        "subtotal": 450
+      }
+    ],
+    "totalAmount": 910,
+    "status": "cancelled",
+    "createTime": "2026-06-13T08:00:00Z",
+    "expectDeliveryTime": "2026-06-15T10:00:00Z",
+    "operator": "王采购",
+    "remark": "库存充足，取消本次补货"
+  }
+]

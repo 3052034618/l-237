@@ -1,0 +1,102 @@
+[
+  {
+    "id": "PM001",
+    "name": "夏日饮料节全场8折",
+    "type": "discount",
+    "rules": {
+      "type": "discount",
+      "discountRate": 0.8,
+      "description": "全场饮料享受8折优惠"
+    },
+    "products": ["P019", "P020", "P021", "P022", "P023", "P024", "P038", "P039", "P045"],
+    "startTime": "2026-06-10T00:00:00Z",
+    "endTime": "2026-06-20T23:59:59Z",
+    "status": "active",
+    "minPurchase": 0,
+    "maxDiscount": 50
+  },
+  {
+    "id": "PM002",
+    "name": "满100减20，满200减50",
+    "type": "fullReduce",
+    "rules": {
+      "type": "fullReduce",
+      "condition": 100,
+      "reduceAmount": 20,
+      "description": "满100元减20元，满200元减50元"
+    },
+    "products": ["P008", "P009", "P010", "P011", "P012", "P013", "P036", "P037"],
+    "startTime": "2026-06-12T00:00:00Z",
+    "endTime": "2026-06-18T23:59:59Z",
+    "status": "active",
+    "minPurchase": 100,
+    "maxDiscount": 50
+  },
+  {
+    "id": "PM003",
+    "name": "洗漱用品组合优惠",
+    "type": "bundle",
+    "rules": {
+      "type": "bundle",
+      "bundleProducts": ["P034", "P035", "P043"],
+      "bundlePrice": 49.9,
+      "description": "牙膏+洗发水+香皂组合价49.9元（原价67.7元）"
+    },
+    "products": ["P034", "P035", "P043"],
+    "startTime": "2026-06-08T00:00:00Z",
+    "endTime": "2026-06-22T23:59:59Z",
+    "status": "active",
+    "minPurchase": 0,
+    "maxDiscount": 30
+  },
+  {
+    "id": "PM004",
+    "name": "生鲜专区6.18大促",
+    "type": "discount",
+    "rules": {
+      "type": "discount",
+      "discountRate": 0.85,
+      "description": "生鲜商品全场85折"
+    },
+    "products": ["P001", "P002", "P003", "P004", "P005", "P006", "P007", "P040", "P041", "P042"],
+    "startTime": "2026-06-15T00:00:00Z",
+    "endTime": "2026-06-20T23:59:59Z",
+    "status": "active",
+    "minPurchase": 0,
+    "maxDiscount": 80
+  },
+  {
+    "id": "PM005",
+    "name": "端午节粽子礼盒优惠",
+    "type": "fullReduce",
+    "rules": {
+      "type": "fullReduce",
+      "condition": 150,
+      "reduceAmount": 30,
+      "description": "冷冻食品满150元减30元"
+    },
+    "products": ["P025", "P026", "P027", "P028", "P029"],
+    "startTime": "2026-06-14T00:00:00Z",
+    "endTime": "2026-06-22T23:59:59Z",
+    "status": "active",
+    "minPurchase": 150,
+    "maxDiscount": 30
+  },
+  {
+    "id": "PM006",
+    "name": "父亲节零食礼包",
+    "type": "bundle",
+    "rules": {
+      "type": "bundle",
+      "bundleProducts": ["P009", "P010", "P011", "P013"],
+      "bundlePrice": 39.9,
+      "description": "薯片+饼干+巧克力+雪饼组合价39.9元（原价48.4元）"
+    },
+    "products": ["P009", "P010", "P011", "P013"],
+    "startTime": "2026-06-16T00:00:00Z",
+    "endTime": "2026-06-21T23:59:59Z",
+    "status": "upcoming",
+    "minPurchase": 0,
+    "maxDiscount": 20
+  }
+]

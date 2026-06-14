@@ -1,0 +1,67 @@
+{
+  "dailySales": [
+    { "date": "2026-05-17", "totalSales": 28560.5, "orderCount": 420, "averageOrderValue": 68.0, "customerCount": 385 },
+    { "date": "2026-05-18", "totalSales": 31240.8, "orderCount": 465, "averageOrderValue": 67.2, "customerCount": 420 },
+    { "date": "2026-05-19", "totalSales": 29875.3, "orderCount": 438, "averageOrderValue": 68.2, "customerCount": 402 },
+    { "date": "2026-05-20", "totalSales": 33450.2, "orderCount": 490, "averageOrderValue": 68.3, "customerCount": 448 },
+    { "date": "2026-05-21", "totalSales": 35680.9, "orderCount": 520, "averageOrderValue": 68.6, "customerCount": 475 },
+    { "date": "2026-05-22", "totalSales": 38920.5, "orderCount": 568, "averageOrderValue": 68.5, "customerCount": 520 },
+    { "date": "2026-05-23", "totalSales": 42350.8, "orderCount": 615, "averageOrderValue": 68.9, "customerCount": 565 },
+    { "date": "2026-05-24", "totalSales": 36780.4, "orderCount": 535, "averageOrderValue": 68.7, "customerCount": 490 },
+    { "date": "2026-05-25", "totalSales": 29560.2, "orderCount": 432, "averageOrderValue": 68.4, "customerCount": 395 },
+    { "date": "2026-05-26", "totalSales": 30890.7, "orderCount": 455, "averageOrderValue": 67.9, "customerCount": 415 },
+    { "date": "2026-05-27", "totalSales": 32450.1, "orderCount": 475, "averageOrderValue": 68.3, "customerCount": 435 },
+    { "date": "2026-05-28", "totalSales": 34120.6, "orderCount": 502, "averageOrderValue": 68.0, "customerCount": 458 },
+    { "date": "2026-05-29", "totalSales": 37560.3, "orderCount": 548, "averageOrderValue": 68.5, "customerCount": 500 },
+    { "date": "2026-05-30", "totalSales": 41280.9, "orderCount": 602, "averageOrderValue": 68.6, "customerCount": 552 },
+    { "date": "2026-05-31", "totalSales": 44560.2, "orderCount": 648, "averageOrderValue": 68.8, "customerCount": 595 },
+    { "date": "2026-06-01", "totalSales": 38450.7, "orderCount": 562, "averageOrderValue": 68.4, "customerCount": 515 },
+    { "date": "2026-06-02", "totalSales": 31680.4, "orderCount": 462, "averageOrderValue": 68.6, "customerCount": 425 },
+    { "date": "2026-06-03", "totalSales": 33240.8, "orderCount": 485, "averageOrderValue": 68.5, "customerCount": 445 },
+    { "date": "2026-06-04", "totalSales": 35670.3, "orderCount": 520, "averageOrderValue": 68.6, "customerCount": 478 },
+    { "date": "2026-06-05", "totalSales": 38920.1, "orderCount": 568, "averageOrderValue": 68.5, "customerCount": 520 },
+    { "date": "2026-06-06", "totalSales": 42350.6, "orderCount": 618, "averageOrderValue": 68.5, "customerCount": 565 },
+    { "date": "2026-06-07", "totalSales": 46780.9, "orderCount": 678, "averageOrderValue": 69.0, "customerCount": 622 },
+    { "date": "2026-06-08", "totalSales": 39560.5, "orderCount": 575, "averageOrderValue": 68.8, "customerCount": 528 },
+    { "date": "2026-06-09", "totalSales": 32890.2, "orderCount": 482, "averageOrderValue": 68.2, "customerCount": 440 },
+    { "date": "2026-06-10", "totalSales": 35450.7, "orderCount": 518, "averageOrderValue": 68.4, "customerCount": 475 },
+    { "date": "2026-06-11", "totalSales": 37120.4, "orderCount": 542, "averageOrderValue": 68.5, "customerCount": 498 },
+    { "date": "2026-06-12", "totalSales": 40560.8, "orderCount": 592, "averageOrderValue": 68.5, "customerCount": 542 },
+    { "date": "2026-06-13", "totalSales": 44280.3, "orderCount": 645, "averageOrderValue": 68.7, "customerCount": 592 },
+    { "date": "2026-06-14", "totalSales": 48560.1, "orderCount": 705, "averageOrderValue": 68.9, "customerCount": 648 },
+    { "date": "2026-06-15", "totalSales": 26420.5, "orderCount": 385, "averageOrderValue": 68.6, "customerCount": 352 }
+  ],
+  "categorySales": [
+    { "category": "生鲜", "amount": 158650.8, "percentage": 28.5 },
+    { "category": "食品", "amount": 142350.5, "percentage": 25.6 },
+    { "category": "饮料", "amount": 98760.2, "percentage": 17.7 },
+    { "category": "日用品", "amount": 76540.6, "percentage": 13.7 },
+    { "category": "冷冻", "amount": 52340.3, "percentage": 9.4 },
+    { "category": "调味品", "amount": 28750.1, "percentage": 5.1 }
+  ],
+  "topProducts": [
+    { "productId": "P019", "productName": "可口可乐 330ml*24罐", "quantity": 1250, "revenue": 71880.0 },
+    { "productId": "P021", "productName": "农夫山泉 550ml*24瓶", "quantity": 1680, "revenue": 49232.0 },
+    { "productId": "P003", "productName": "红富士苹果", "quantity": 2850, "revenue": 27930.0 },
+    { "productId": "P038", "productName": "蒙牛纯牛奶 250ml*16盒", "quantity": 890, "revenue": 44411.0 },
+    { "productId": "P008", "productName": "康师傅红烧牛肉面", "quantity": 3560, "revenue": 16020.0 },
+    { "productId": "P001", "productName": "有机西红柿", "quantity": 1580, "revenue": 14062.0 },
+    { "productId": "P030", "productName": "维达抽纸 3层100抽*8包", "quantity": 780, "revenue": 31122.0 },
+    { "productId": "P014", "productName": "金龙鱼花生油 5L", "quantity": 285, "revenue": 31321.5 },
+    { "productId": "P040", "productName": "西瓜(麒麟瓜)", "quantity": 2150, "revenue": 8557.0 },
+    { "productId": "P020", "productName": "百事可乐 500ml", "quantity": 4200, "revenue": 14700.0 }
+  ],
+  "storeSales": [
+    { "storeId": "S001", "storeName": "智慧生活超市(旗舰店)", "totalSales": 285680.5, "percentage": 51.3 },
+    { "storeId": "S002", "storeName": "智慧生活超市(海淀店)", "totalSales": 142560.8, "percentage": 25.6 },
+    { "storeId": "S004", "storeName": "智慧生活超市(西城店)", "totalSales": 128751.6, "percentage": 23.1 }
+  ],
+  "monthlySummary": {
+    "totalSales": 1125680.5,
+    "totalOrders": 16520,
+    "averageDailySales": 37522.7,
+    "averageOrderValue": 68.1,
+    "totalCustomers": 15120,
+    "growthRate": 12.5
+  }
+}

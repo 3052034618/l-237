@@ -1,0 +1,62 @@
+[
+  {
+    "id": "S001",
+    "name": "智慧生活超市(旗舰店)",
+    "address": "北京市朝阳区建国路88号万达广场B1层",
+    "phone": "010-88886666",
+    "manager": "张伟",
+    "area": 2800,
+    "openTime": "07:00",
+    "closeTime": "22:30",
+    "status": "open",
+    "createdAt": "2022-03-15T00:00:00Z"
+  },
+  {
+    "id": "S002",
+    "name": "智慧生活超市(海淀店)",
+    "address": "北京市海淀区中关村大街15号",
+    "phone": "010-66668888",
+    "manager": "李娜",
+    "area": 1800,
+    "openTime": "07:30",
+    "closeTime": "22:00",
+    "status": "open",
+    "createdAt": "2022-08-20T00:00:00Z"
+  },
+  {
+    "id": "S003",
+    "name": "智慧生活超市(丰台店)",
+    "address": "北京市丰台区丽泽路18号",
+    "phone": "010-55557777",
+    "manager": "王强",
+    "area": 1500,
+    "openTime": "08:00",
+    "closeTime": "21:30",
+    "status": "renovation",
+    "createdAt": "2023-01-10T00:00:00Z"
+  },
+  {
+    "id": "S004",
+    "name": "智慧生活超市(西城店)",
+    "address": "北京市西城区金融街35号",
+    "phone": "010-77779999",
+    "manager": "赵敏",
+    "area": 2200,
+    "openTime": "07:00",
+    "closeTime": "22:00",
+    "status": "open",
+    "createdAt": "2023-06-05T00:00:00Z"
+  },
+  {
+    "id": "S005",
+    "name": "智慧生活超市(通州店)",
+    "address": "北京市通州区新华大街66号",
+    "phone": "010-99995555",
+    "manager": "刘洋",
+    "area": 1600,
+    "openTime": "07:30",
+    "closeTime": "22:00",
+    "status": "closed",
+    "createdAt": "2023-11-12T00:00:00Z"
+  }
+]

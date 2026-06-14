@@ -1,0 +1,143 @@
+[
+  {
+    "id": "A001",
+    "type": "lowStock",
+    "title": "库存不足预警",
+    "description": "商品【老干妈辣椒酱】当前库存8瓶，已低于安全库存25瓶，请及时补货",
+    "severity": "error",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "relatedId": "P016",
+    "status": "unread",
+    "createTime": "2026-06-15T08:15:00Z"
+  },
+  {
+    "id": "A002",
+    "type": "lowStock",
+    "title": "库存不足预警",
+    "description": "商品【思念汤圆 400g】当前库存5袋，已低于安全库存20袋，请及时补货",
+    "severity": "error",
+    "storeId": "S002",
+    "storeName": "智慧生活超市(海淀店)",
+    "relatedId": "P027",
+    "status": "unread",
+    "createTime": "2026-06-15T08:20:00Z"
+  },
+  {
+    "id": "A003",
+    "type": "lowStock",
+    "title": "库存不足预警",
+    "description": "商品【胡萝卜】当前库存15斤，已低于安全库存40斤，请及时补货",
+    "severity": "warning",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "relatedId": "P041",
+    "status": "unread",
+    "createTime": "2026-06-15T08:30:00Z"
+  },
+  {
+    "id": "A004",
+    "type": "schedulingConflict",
+    "title": "排班冲突预警",
+    "description": "员工【张小红】2026-06-16已申请换班，请及时处理",
+    "severity": "warning",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "relatedId": "E001",
+    "status": "unread",
+    "createTime": "2026-06-15T09:00:00Z"
+  },
+  {
+    "id": "A005",
+    "type": "promotionExpiring",
+    "title": "促销活动即将到期",
+    "description": "促销活动【满100减20，满200减50】将于2026-06-18结束，请提前规划后续活动",
+    "severity": "info",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "relatedId": "PM002",
+    "status": "unread",
+    "createTime": "2026-06-15T09:30:00Z"
+  },
+  {
+    "id": "A006",
+    "type": "expiringProduct",
+    "title": "商品临期预警",
+    "description": "商品【新鲜牛奶 1L】有20盒将于3天内到期，请优先销售或处理",
+    "severity": "warning",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "relatedId": "P006",
+    "status": "read",
+    "createTime": "2026-06-15T10:00:00Z"
+  },
+  {
+    "id": "A007",
+    "type": "expiringProduct",
+    "title": "商品临期预警",
+    "description": "商品【猪肉(前腿)】有8斤将于明天到期，请立即处理",
+    "severity": "error",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "relatedId": "P007",
+    "status": "unread",
+    "createTime": "2026-06-15T10:15:00Z"
+  },
+  {
+    "id": "A008",
+    "type": "deviceFault",
+    "title": "设备故障预警",
+    "description": "3号冷藏柜温度异常，当前温度8℃，请尽快检查维修",
+    "severity": "error",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "status": "unread",
+    "createTime": "2026-06-15T10:45:00Z"
+  },
+  {
+    "id": "A009",
+    "type": "employeeLeave",
+    "title": "员工请假通知",
+    "description": "员工【赵刚】因事请假，请假时间：2026-06-16至2026-06-18，请安排调班",
+    "severity": "info",
+    "storeId": "S002",
+    "storeName": "智慧生活超市(海淀店)",
+    "relatedId": "E011",
+    "status": "read",
+    "createTime": "2026-06-14T16:00:00Z"
+  },
+  {
+    "id": "A010",
+    "type": "promotionExpiring",
+    "title": "促销活动即将到期",
+    "description": "促销活动【夏日饮料节全场8折】将于2026-06-20结束，请提前规划后续活动",
+    "severity": "info",
+    "storeId": "S001",
+    "storeName": "智慧生活超市(旗舰店)",
+    "relatedId": "PM001",
+    "status": "read",
+    "createTime": "2026-06-15T11:00:00Z"
+  },
+  {
+    "id": "A011",
+    "type": "schedulingConflict",
+    "title": "排班人员不足",
+    "description": "2026-06-17晚班收银岗位仅1人排班，建议增加人员",
+    "severity": "warning",
+    "storeId": "S002",
+    "storeName": "智慧生活超市(海淀店)",
+    "status": "unread",
+    "createTime": "2026-06-15T11:30:00Z"
+  },
+  {
+    "id": "A012",
+    "type": "deviceFault",
+    "title": "设备故障预警",
+    "description": "5号收银机扫描枪故障，影响结账效率，请更换设备",
+    "severity": "warning",
+    "storeId": "S004",
+    "storeName": "智慧生活超市(西城店)",
+    "status": "resolved",
+    "createTime": "2026-06-14T14:20:00Z"
+  }
+]
